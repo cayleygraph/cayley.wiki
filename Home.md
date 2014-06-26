@@ -4,5 +4,5 @@ Just getting started here; discussions ought to go to the [mailing list](https:/
 
 ## Quick examples and experiments
 
-* a [https://gist.github.com/iand/d755421daf157685da7a Getting started] RDF NTriples example
+* a [Getting started](https://gist.github.com/iand/d755421daf157685da7a) RDF NTriples example
 * another [example](https://gist.github.com/danbri/58db1297f3b488da9f86) with FOAF data
