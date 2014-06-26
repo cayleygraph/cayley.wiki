@@ -1,3 +1,8 @@
 ## Welcome to the Cayley wiki!
 
 Just getting started here; discussions ought to go to the [mailing list](https://groups.google.com/forum/?hl=en#!forum/cayley-users) but a place to link to gists, and store data on discussion topics; this is it. 
+
+## Quick examples and experiments
+
+* a [https://gist.github.com/iand/d755421daf157685da7a Getting started] RDF NTriples example
+* another [https://gist.github.com/danbri/58db1297f3b488da9f86 example] with FOAF data
