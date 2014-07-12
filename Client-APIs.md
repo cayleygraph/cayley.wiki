@@ -1,5 +1,5 @@
 The current list of client libraries that connect to Cayley in various languages.
 
-This should get easier as various API calls become more higher level and bindings become easier. Feel free to comment/PR on #64 as that starts to take shape.
+This should get easier as various API calls become more higher level and bindings become easier. Feel free to [comment/PR on #64](https://github.com/google/cayley/issues/64)  as that starts to take shape.
 
 **Clojure**: https://github.com/wgb/cayley-clj
