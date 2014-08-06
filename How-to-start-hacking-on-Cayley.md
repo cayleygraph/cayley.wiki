@@ -7,7 +7,7 @@ But suppose you want to contribute back on your own fork (and pull requests are 
 ```
 mkdir -p $GOPATH/src/github.com/google
 cd $GOPATH/src/github.com/google
-git clone github.com/$GITHUBUSERNAME/cayley
+git clone https://github.com/$GITHUBUSERNAME/cayley
 ```
 
 ...where $GITHUBUSERNAME is, well, your GitHub username :) You'll probably want to add
