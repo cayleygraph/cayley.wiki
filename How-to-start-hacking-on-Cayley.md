@@ -1,4 +1,4 @@
-First, you'll need a Go workspace. This is outlined by the Go team at http://golang.org/doc/code.html and is sort of the official way of going about it.
+First, you'll need Go 1.3.x and a Go workspace. This is outlined by the Go team at http://golang.org/doc/code.html and is sort of the official way of going about it.
 
 If you just want to build Cayley and check out the source, or use it as a library, a simple `go get github.com/google/cayley` will work!
 
