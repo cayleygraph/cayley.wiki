@@ -2,6 +2,18 @@
 
 Just getting started here; discussions ought to go to the [mailing list](https://groups.google.com/forum/?hl=en#!forum/cayley-users) but a place to link to gists, and store data on discussion topics; this is it. 
 
+## Where can I find out more about Cayley?
+
+Do watch the I/O bytes video, [Managing Graph Data in Cayley](https://www.youtube.com/watch?v=0oOwrBEeQss). Asking questions on Twitter or the mailing list works well too. 
+
+Also check out the [change history](https://github.com/google/cayley/wiki/Update-Log)
+
+## How can I help?
+
+[Check out the contributing guidelines](https://github.com/google/cayley/blob/master/CONTRIBUTING.md) for some pointers. Also see the issues tagged [Starter](https://github.com/google/cayley/labels/Starter) which are straightforward bugs or features that require some understanding but not much intricate code.
+
+If you're a designer or good with frontends, the UI is a little unloved and could use some help. 
+
 ## Quick examples and experiments
 
 * a [Getting started](https://gist.github.com/iand/d755421daf157685da7a) RDF NTriples example
