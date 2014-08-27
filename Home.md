@@ -6,6 +6,8 @@ Just getting started here; discussions ought to go to the [mailing list](https:/
 
 Do watch the I/O bytes video, [Managing Graph Data in Cayley](https://www.youtube.com/watch?v=0oOwrBEeQss). Asking questions on Twitter or the mailing list works well too. 
 
+[Check out the slides from the GDG talk in NYC](https://docs.google.com/presentation/d/13N9tSRuBUxi98Z8xUNoUZp5PKjtwJuXoLPeOIWD6Pp0/edit?usp=sharing) for another look at Cayley. 
+
 Also check out the [change history](https://github.com/google/cayley/wiki/Update-Log)
 
 ## How can I help?
