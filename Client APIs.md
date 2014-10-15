@@ -13,3 +13,5 @@ This should get easier as various API calls become more higher level and binding
 **Python**: https://github.com/ziyasal/pyley
 
 **.NET**: https://github.com/ziyasal/Cayley.Net
+
+**Rust** (in early stage): https://github.com/shamansir/cayley-rust
