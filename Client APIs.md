@@ -15,3 +15,5 @@ This should get easier as various API calls become more higher level and binding
 **.NET**: https://github.com/ziyasal/Cayley.Net
 
 **Rust** (in early stage): https://github.com/shamansir/cayley-rust
+
+**Haskell**: https://github.com/MichelBoucey/cayley-client
