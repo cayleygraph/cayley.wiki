@@ -28,7 +28,7 @@ With that in place, that folder will reflect your local fork, be able to take ch
 For iterating, it can be helpful to, from the directory, run
 
 ```
-go build . && ./cayley <subcommand> <your options>
+go build ./cmd/cayley && ./cayley <subcommand> <your options>
 ```
 
 Which will also resolve the relevant static content paths for serving HTTP.
