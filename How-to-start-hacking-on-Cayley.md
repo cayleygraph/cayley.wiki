@@ -28,6 +28,8 @@ With that in place, that folder will reflect your local fork, be able to take ch
 For iterating, it can be helpful to, from the directory, run
 
 ```
+go get github.com/tools/godep
+godep restore
 go build ./cmd/cayley && ./cayley <subcommand> <your options>
 ```
 
